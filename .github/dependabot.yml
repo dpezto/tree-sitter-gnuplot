@@ -2,12 +2,18 @@ version: 2
 updates:
   - package-ecosystem: github-actions
     directory: /
+    groups:
+      github-actions:
+        patterns: ["*"]
     schedule:
       interval: weekly
     cooldown:
       default-days: 5
   - package-ecosystem: npm
     directory: /
+    groups:
+      npm:
+        patterns: ["*"]
     schedule:
       interval: weekly
     cooldown:
@@ -24,6 +30,9 @@ updates:
         update-types: ["version-update:semver-minor"]
   - package-ecosystem: cargo
     directory: /
+    groups:
+      cargo:
+        patterns: ["*"]
     schedule:
       interval: weekly
     cooldown:
@@ -33,6 +42,9 @@ updates:
       include: scope
   - package-ecosystem: pip
     directory: /
+    groups:
+      pip:
+        patterns: ["*"]
     schedule:
       interval: weekly
     cooldown:
