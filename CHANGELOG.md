@@ -4,6 +4,14 @@ All notable changes are documented here. This file is maintained automatically b
 [release-please](https://github.com/googleapis/release-please) from Conventional-Commit
 history; do not edit it by hand.
 
+## [5.0.1](https://github.com/dpezto/tree-sitter-gnuplot/compare/v5.0.0...v5.0.1) (2026-12-22)
+
+
+### Bug Fixes
+
+* **swift:** let Swift projects resolve the package again ([#103](https://github.com/dpezto/tree-sitter-gnuplot/issues/103)) ([4c04b14](https://github.com/dpezto/tree-sitter-gnuplot/commit/4c04b14fda6278119a580fa30d162efdacc3a16c))
+* **swift:** restore dependency resolution ([4c04b14](https://github.com/dpezto/tree-sitter-gnuplot/commit/4c04b14fda6278119a580fa30d162efdacc3a16c))
+
 ## [5.0.0](https://github.com/dpezto/tree-sitter-gnuplot/compare/v4.2.1...v5.0.0) (2026-11-19)
 
 
